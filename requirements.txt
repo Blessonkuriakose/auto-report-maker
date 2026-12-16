@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas
+openpyxl
+xlrd
+matplotlib
+reportlab
+python-docx
+pydantic
+anthropic
